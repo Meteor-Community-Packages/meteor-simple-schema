@@ -1,4 +1,4 @@
-aldeed:simple-schema@2.0.0
+aldeed:simple-schema@3.0.1
 babel-compiler@7.11.0
 babel-runtime@1.5.2
 core-runtime@1.0.0
@@ -10,7 +10,7 @@ ecmascript-runtime-server@0.11.1
 fetch@0.1.5
 http@1.4.4
 inter-process-messaging@0.1.2
-local-test:aldeed:simple-schema@2.0.0
+local-test:aldeed:simple-schema@3.0.1
 meteor@2.0.1
 meteortesting:browser-tests@1.4.2
 meteortesting:mocha@2.1.0
