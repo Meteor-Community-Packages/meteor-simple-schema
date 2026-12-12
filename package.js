@@ -7,7 +7,7 @@ Package.describe({
 });
 
 Npm.depends({
-    'mongo-object': '3.0.1',
+    'mongo-object': '3.0.7',
     'message-box': '0.2.7',
     'chai': '6.2.2',
     'chai-as-promised': '8.0.2',
