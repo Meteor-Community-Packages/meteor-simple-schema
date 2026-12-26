@@ -4,6 +4,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [Unreleased](#unreleased)
 - [3.0.1](#301)
 - [3.0.0](#300)
 - [1.13.1](#1131)
@@ -52,6 +53,10 @@
 - [0.0.4](#004)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Unreleased
+
+- Updated `message-box` to 1.0.3 to remove Lodash template dependencies while preserving validation message fallbacks.
 
 ## 3.0.1
 
