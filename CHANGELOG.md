@@ -4,6 +4,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [3.0.1](#301)
 - [3.0.0](#300)
 - [1.13.1](#1131)
 - [1.7.3 and higher](#173-and-higher)
@@ -51,6 +52,10 @@
 - [0.0.4](#004)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## 3.0.1
+
+- Updated `mongo-object` from 3.0.1 to 3.0.7.
 
 ## 3.0.0
 
